@@ -2,6 +2,10 @@
 
 Two free **MIT-licensed Lite kits** for Codex, Claude Code and independent use. Inspect the source, try the examples and adapt them to your own project. Commercial reuse is allowed with the required MIT notice.
 
+[![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
+
+Both Lite kits are listed in Awesome Agent Skills.
+
 ## Arabic Landing Page Kit Lite
 
 Turn a small JSON brief into an editable Arabic RTL service page. Includes one responsive design, a Python 3.9+ standard-library generator and a fictional example. The inquiry form previews, copies or downloads a summary locally; it sends nothing.
