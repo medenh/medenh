@@ -1,10 +1,16 @@
-# Practical, open-source skills
+# Practical skills for Arabic client work
 
-Three free **MIT-licensed Lite kits** for Codex, Claude Code and independent use. Inspect the source, try the examples and adapt them to your own project. Commercial reuse is allowed with the required MIT notice.
+For freelancers, developers and small agencies serving Arabic-speaking clients: three free **MIT-licensed Lite kits**, with English guides and inspectable examples. Start with the relevant task below; commercial reuse of Lite is allowed with the required MIT notice.
+
+| Your next client task | Free starting point | Optional full companion adds |
+| --- | --- | --- |
+| Prepare an editable Arabic service page | [One design, JSON brief and local Python generator](https://github.com/medenh/arabic-landing-page-kit-lite) | Three visual themes, more briefs and supporting workflow resources |
+| Explain a Google Ads search-term review | [Manual checklist, synthetic CSV and worked review](https://github.com/medenh/google-ads-workflow-kit-lite) | Ten workflow routes, broader references and two optional offline utilities |
+| Review a small function against its contract | [English static-review sampler and worked evidence ledger](https://github.com/medenh/verified-engineering-audit-lite) | Broader engineering/audit guidance and local record/report helpers |
+
+**Language fit:** Lite's main guides and review examples are English; the landing-page output is Arabic. The full companions' core instruction/reference libraries are mainly Arabic. Review the language and scope before buying.
 
 [![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
-
-The Landing and Ads Lite kits are listed in Awesome Agent Skills.
 
 ## Arabic Landing Page Kit Lite
 
@@ -26,7 +32,9 @@ One bounded static review of a function against its explicit contract. Includes 
 
 All three repositories include English documentation with Arabic, Spanish and Simplified Chinese summaries or translations. AI-host access is separate; the landing-page generator and manual review checklist can be used without an AI subscription.
 
-### Optional full companions
+### Choose a full companion when you need the broader library
+
+The paid ZIPs have separate commercial licenses for internal users and finished client deliverables. The reusable source libraries cannot be redistributed under those paid licenses; each product page states its current price and user tier. AI subscriptions, hosting and managed client work are separate.
 
 Explore the separate [Arabic Landing Page Kit](https://ahmediscape.gumroad.com/l/arabic-landing-page-kit?utm_source=github&utm_medium=profile&utm_campaign=lite_launch&utm_content=landing) or [Google Ads Workflow Kit](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=profile&utm_campaign=lite_launch&utm_content=ads) or [Verified Engineering Audit](https://ahmediscape.gumroad.com/l/verified-engineering-audit?utm_source=github&utm_medium=profile&utm_campaign=engineering_lite&utm_content=engineering) on Gumroad for broader workflows and resources under their own commercial licenses. Lite works independently; purchase is optional.
 
