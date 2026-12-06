@@ -14,6 +14,14 @@ For freelancers, developers and small agencies serving Arabic-speaking clients: 
 
 [![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
 
+## One accepted Lovable or Bolt app bug — $149
+
+For founders with a stuck exported React / Vite-style web project: [medenh Repair Desk](https://medenh.github.io/ai-app-repair/?utm_source=github&utm_medium=profile&utm_campaign=repair_launch_149). Scope and delivery date are agreed before payment. Receive changed files/a patch, verification results and apply/rollback notes.
+
+**[Try the original before/after demo](https://medenh.github.io/ai-app-repair/demo/) · [Inspect seven executed tests and the source](https://github.com/medenh/ai-app-repair) · [Request a non-confidential scope check](https://github.com/medenh/ai-app-repair/issues/new?template=repair-fit-check.yml)**
+
+The deliberately introduced demo bug claims success after a failed save. It uses an in-memory JavaScript stub, not a real database or customer project, and was not run inside Lovable or Bolt. This separate paid service uses AI assistance; source/data-processing requirements are agreed before files are shared. No account passwords, full rebuilds or production deployments are included.
+
 ## Arabic Landing Page Kit Lite
 
 Turn a small JSON brief into an editable Arabic RTL service page. Includes one responsive design, a Python 3.9+ standard-library generator and a fictional example. The inquiry form previews, copies or downloads a summary locally; it sends nothing.
