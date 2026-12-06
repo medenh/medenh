@@ -10,6 +10,8 @@ For freelancers, developers and small agencies serving Arabic-speaking clients: 
 
 **Language fit:** Lite's main guides and review examples are English; the landing-page output is Arabic. The full companions' core instruction/reference libraries are mainly Arabic. Review the language and scope before buying.
 
+**Free agency resource:** [Client handoff checklist — three inspectable examples](CLIENT-HANDOFF-CHECKLIST.md). Copy the acceptance sheet to record evidence, unknowns and the next check for a page, search-term review or static code review.
+
 [![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
 
 ## Arabic Landing Page Kit Lite
