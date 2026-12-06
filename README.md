@@ -38,4 +38,14 @@ The paid ZIPs have separate commercial licenses for internal users and finished 
 
 Explore the separate [Arabic Landing Page Kit](https://ahmediscape.gumroad.com/l/arabic-landing-page-kit?utm_source=github&utm_medium=profile&utm_campaign=lite_launch&utm_content=landing) or [Google Ads Workflow Kit](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=profile&utm_campaign=lite_launch&utm_content=ads) or [Verified Engineering Audit](https://ahmediscape.gumroad.com/l/verified-engineering-audit?utm_source=github&utm_medium=profile&utm_campaign=engineering_lite&utm_content=engineering) on Gumroad for broader workflows and resources under their own commercial licenses. Lite works independently; purchase is optional.
 
+### Buy a full kit
+
+| Full product | Payhip | Gumroad |
+| --- | --- | --- |
+| Arabic Landing Page Kit | [View kit](https://payhip.com/b/ADKq8?utm_source=github&utm_medium=profile&utm_campaign=agency_handoffs_dec2026) | [View kit](https://ahmediscape.gumroad.com/l/arabic-landing-page-kit?utm_source=github&utm_medium=profile&utm_campaign=agency_handoffs_dec2026) |
+| Google Ads Workflow Kit | [View kit](https://payhip.com/b/xYPNF?utm_source=github&utm_medium=profile&utm_campaign=agency_handoffs_dec2026) | [View kit](https://ahmediscape.gumroad.com/l/google-ads-workflow-kit?utm_source=github&utm_medium=profile&utm_campaign=agency_handoffs_dec2026) |
+| Verified Engineering Audit | [View kit](https://payhip.com/b/mEBy4?utm_source=github&utm_medium=profile&utm_campaign=agency_handoffs_dec2026) | [View kit](https://ahmediscape.gumroad.com/l/verified-engineering-audit?utm_source=github&utm_medium=profile&utm_campaign=agency_handoffs_dec2026) |
+
+**US$49 Single / US$149 Agency or Team**, before applicable checkout taxes. Single covers one named user; Agency / Team covers up to five internal users. Both tiers contain the same functional files. The full libraries are mainly Arabic; inspect the English Lite examples and each product's scope before purchase.
+
 Independent projects; not affiliated with Google, OpenAI or Anthropic.
