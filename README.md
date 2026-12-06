@@ -48,4 +48,10 @@ Explore the separate [Arabic Landing Page Kit](https://ahmediscape.gumroad.com/l
 
 **US$49 Single / US$149 Agency or Team**, before applicable checkout taxes. Single covers one named user; Agency / Team covers up to five internal users. Both tiers contain the same functional files. The full libraries are mainly Arabic; inspect the English Lite examples and each product's scope before purchase.
 
+## A free read-color-talk sample for ages 4-6
+
+For parents, caregivers and early-years educators: [try three actual interior pages from **The Picnic We Made Together**](https://github.com/medenh/picnic-read-color-sample), with a printable grown-up guide and counting answers. The five-page PDF is free without sign-up, and may be printed for your household or your own classroom. It contains nonconsecutive excerpts, not a complete story.
+
+The themes are listening, plant care and counting. Text and illustrations were created using generative AI, then edited and digitally reviewed; no independent child/classroom trial or measured learning outcome is claimed. The [full 128-page paperback by medenh](https://www.amazon.com/dp/B0HV1ZKKGK) is optional. Its 128 total pages include 48 story-coloring scenes, 48 blank backs, 24 activity pages and eight support pages.
+
 Independent projects; not affiliated with Google, OpenAI or Anthropic.
